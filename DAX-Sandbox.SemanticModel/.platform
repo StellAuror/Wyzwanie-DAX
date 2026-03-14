@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "DAX-Sandbox"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "06bb7b22-e493-47b2-bc40-38ad1e6bf4ae"
+  }
+}
