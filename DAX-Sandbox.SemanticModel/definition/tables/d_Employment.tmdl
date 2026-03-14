@@ -1,0 +1,12 @@
+table d_Employment
+	lineageTag: 4977afeb-d863-4696-905a-d0f64e7bc2a9
+
+	column Employment
+		lineageTag: 52ab5ece-be77-4204-954b-a7d609ee817e
+		isNameInferred
+		sourceColumn: f_Respondents[Employment]
+
+	partition d_Employment = calculated
+		mode: import
+		source = FILTER(DISTINCT(f_Respondents[Employment]), [Employment] <> BLANK())
+

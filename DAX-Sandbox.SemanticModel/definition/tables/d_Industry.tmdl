@@ -1,0 +1,12 @@
+table d_Industry
+	lineageTag: 78c91d99-bb83-44c7-b517-d7c7ec1652b1
+
+	column Industry
+		lineageTag: 51d28b2b-e420-436b-9912-ee1ca52a0f1f
+		isNameInferred
+		sourceColumn: f_Respondents[Industry]
+
+	partition d_Industry = calculated
+		mode: import
+		source = FILTER(DISTINCT(f_Respondents[Industry]), [Industry] <> BLANK())
+

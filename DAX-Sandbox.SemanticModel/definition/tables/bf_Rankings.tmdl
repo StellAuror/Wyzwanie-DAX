@@ -1,4 +1,5 @@
-table d_Rankings
+table bf_Rankings
+	isHidden
 	lineageTag: 6a1d016c-6e24-49b1-8240-47f470ddb896
 
 	column QuestionGroup
@@ -33,6 +34,12 @@ table d_Rankings
 		sourceColumn: Rank
 
 		annotation SummarizationSetBy = Automatic
+
+	column ResponseId
+		dataType: string
+		lineageTag: cb093b8b-a452-4696-a002-3e28fa9b383b
+		summarizeBy: none
+		sourceColumn: ResponseId
 
 	partition 'Query1 (4)' = m
 		mode: import
@@ -89,19 +96,18 @@ table d_Rankings
 				        Unpivot  = Table.UnpivotOtherColumns(T, {"ResponseId"}, "ColumnName", "Rank"),
 				        Notnull  = Table.SelectRows(Unpivot, each [Rank] <> null and [Rank] <> ""),
 				        WithGrp  = Table.AddColumn(Notnull, "QuestionGroup", each groupName, type text),
-				        WithLbl  = Table.AddColumn(WithGrp, "ItemLabel", 
-				                       each if Record.HasFields(LabelMap, [ColumnName]) 
-				                            then Record.Field(LabelMap, [ColumnName]) 
+				        WithLbl  = Table.AddColumn(WithGrp, "ItemLabel",
+				                       each if Record.HasFields(LabelMap, [ColumnName])
+				                            then Record.Field(LabelMap, [ColumnName])
 				                            else [ColumnName], type text),
 				        Typed    = Table.TransformColumnTypes(WithLbl, {{"Rank", Int64.Type}})
 				    in
-				        Table.SelectColumns(Typed, {"QuestionGroup", "ColumnName", "ItemLabel", "Rank"}),
+				        Table.SelectColumns(Typed, {"ResponseId", "QuestionGroup", "ColumnName", "ItemLabel", "Rank"}),
 				
 				    Combined = Table.Combine(List.Transform(Groups, each ExpandGroup(_{0}, _{1}))),
-				    #"Replaced Errors" = Table.ReplaceErrorValues(Combined, {{"Rank", null}}),
-				    Distinct = Table.Distinct(#"Replaced Errors")
+				    #"Replaced Errors" = Table.ReplaceErrorValues(Combined, {{"Rank", null}})
 				in
-				    Distinct
+				    #"Replaced Errors"
 
 	annotation PBI_NavigationStepName = Navigation
 

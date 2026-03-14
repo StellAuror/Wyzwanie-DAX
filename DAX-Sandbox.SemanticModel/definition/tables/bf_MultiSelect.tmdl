@@ -1,4 +1,5 @@
-table d_MultiSelect
+table bf_MultiSelect
+	isHidden
 	lineageTag: cc8e516d-b3bf-49b3-b628-508b03acb36d
 
 	column Question
@@ -17,6 +18,12 @@ table d_MultiSelect
 
 		annotation SummarizationSetBy = Automatic
 
+	column ResponseId
+		dataType: string
+		lineageTag: 33a53fa2-fdfc-44a6-adfe-dd832fb34024
+		summarizeBy: none
+		sourceColumn: ResponseId
+
 	partition 'Query1 (3)' = m
 		mode: import
 		source =
@@ -34,7 +41,7 @@ table d_MultiSelect
 				        Clean  = Table.SelectRows(Ren, each [Answer] <> ""),
 				        WithQ  = Table.AddColumn(Clean, "Question", each col, type text)
 				    in
-				        Table.SelectColumns(WithQ, {"Question", "Answer"}),
+				        Table.SelectColumns(WithQ, {"ResponseId", "Question", "Answer"}),
 				
 				    Cols = {
 				        "DevType", "LearnCode", "AILearnHow",
@@ -46,10 +53,9 @@ table d_MultiSelect
 				        "OpSysPersonal use", "OpSysProfessional use"
 				    },
 				
-				    Combined = Table.Combine(List.Transform(Cols, Expand)),
-				    Distinct = Table.Distinct(Combined)
+				    Combined = Table.Combine(List.Transform(Cols, Expand))
 				in
-				    Distinct
+				    Combined
 
 	annotation PBI_NavigationStepName = Navigation
 

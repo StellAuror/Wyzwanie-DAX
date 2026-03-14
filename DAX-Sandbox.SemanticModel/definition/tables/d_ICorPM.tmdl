@@ -1,0 +1,12 @@
+table d_ICorPM
+	lineageTag: cb524e37-7ae2-4352-8a58-cc83a0066087
+
+	column ICorPM
+		lineageTag: ce65641c-d1d7-4f1b-934f-ae8e96427ef6
+		isNameInferred
+		sourceColumn: f_Respondents[ICorPM]
+
+	partition d_ICorPM = calculated
+		mode: import
+		source = FILTER(DISTINCT(f_Respondents[ICorPM]), [ICorPM] <> BLANK())
+

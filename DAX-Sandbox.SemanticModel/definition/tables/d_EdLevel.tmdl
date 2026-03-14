@@ -1,0 +1,33 @@
+table d_EdLevel
+	lineageTag: b60f60b9-4c87-4373-af8c-d5c26b179ba4
+
+	column EdLevel
+		lineageTag: ab43295e-1f0a-4556-bd15-5ed8cf18743c
+		isNameInferred
+		sourceColumn: f_Respondents[EdLevel]
+		sortByColumn: EdLevel_Sort
+
+	column EdLevel_Sort
+		lineageTag: 17ec77d5-2215-4696-b1f7-ea30382ffce8
+		isNameInferred
+		sourceColumn: [EdLevel_Sort]
+
+	partition d_EdLevel = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    FILTER(DISTINCT(f_Respondents[EdLevel]), [EdLevel] <> BLANK()),
+				    "EdLevel_Sort",
+				    SWITCH([EdLevel],
+				        "Primary/elementary school",                                                  1,
+				        "Secondary school (e.g. American high school)",                               2,
+				        "Some college/university study without earning a degree",                     3,
+				        "Associate degree (A.A., A.S., etc.)",                                        4,
+				        "Bachelor's degree (B.A., B.S., B.Eng., etc.)",                               5,
+				        "Master's degree (M.A., M.S., M.Eng., MBA, etc.)",                            6,
+				        "Professional degree (JD, MD, Ph.D, Ed.D, etc.)",                            7,
+				        "Something else",                                                             98,
+				        99
+				    )
+				)
+

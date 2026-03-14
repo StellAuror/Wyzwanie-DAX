@@ -1,0 +1,12 @@
+table d_MainBranch
+	lineageTag: 04e1c471-9c37-42f4-9d6a-8dd21d9b976d
+
+	column MainBranch
+		lineageTag: a931d5ad-7164-4c44-ad82-d31cd2463fe8
+		isNameInferred
+		sourceColumn: f_Respondents[MainBranch]
+
+	partition d_MainBranch = calculated
+		mode: import
+		source = FILTER(DISTINCT(f_Respondents[MainBranch]), [MainBranch] <> BLANK())
+

@@ -1,0 +1,33 @@
+table d_OrgSize
+	lineageTag: e0f4d069-d104-4043-815d-f00fe439a23c
+
+	column OrgSize
+		lineageTag: 45a95f5c-e2a9-4286-8756-9e3dc1637841
+		isNameInferred
+		sourceColumn: f_Respondents[OrgSize]
+		sortByColumn: OrgSize_Sort
+
+	column OrgSize_Sort
+		lineageTag: 98cdb5ed-f393-4060-ad05-6012dc98329d
+		isNameInferred
+		sourceColumn: [OrgSize_Sort]
+
+	partition d_OrgSize = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    FILTER(DISTINCT(f_Respondents[OrgSize]), [OrgSize] <> BLANK()),
+				    "OrgSize_Sort",
+				    SWITCH([OrgSize],
+				        "Just me - I am a freelancer, sole proprietor, etc.", 1,
+				        "2 to 9 employees",        2,
+				        "10 to 19 employees",       3,
+				        "20 to 99 employees",       4,
+				        "100 to 499 employees",     5,
+				        "500 to 999 employees",     6,
+				        "1,000 to 9,999 employees", 7,
+				        "10,000 or more employees", 8,
+				        99
+				    )
+				)
+

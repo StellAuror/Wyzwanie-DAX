@@ -1,4 +1,5 @@
-table d_Technologies
+table bf_Technologies
+	isHidden
 	lineageTag: fb9a8745-3594-4658-9402-09c141aedfce
 
 	column Category
@@ -25,6 +26,12 @@ table d_Technologies
 
 		annotation SummarizationSetBy = Automatic
 
+	column ResponseId
+		dataType: string
+		lineageTag: 1c6ebec2-4d8c-4536-af10-d3bb32433f9c
+		summarizeBy: none
+		sourceColumn: ResponseId
+
 	partition 'Query1 (2)' = m
 		mode: import
 		source =
@@ -44,7 +51,7 @@ table d_Technologies
 				        WithCat = Table.AddColumn(Clean,  "Category", each cat,    type text),
 				        WithSt  = Table.AddColumn(WithCat,"Status",   each status, type text)
 				    in
-				        Table.SelectColumns(WithSt, {"Category", "Technology", "Status"}),
+				        Table.SelectColumns(WithSt, {"ResponseId", "Category", "Technology", "Status"}),
 				
 				    Defs = {
 				        {"Language",     "LanguageHaveWorkedWith",           "HaveWorked"},
@@ -76,10 +83,9 @@ table d_Technologies
 				        {"SOTag",        "SOTagsAdmired",                    "Admired"}
 				    },
 				
-				    Combined = Table.Combine(List.Transform(Defs, each Expand(_{0}, _{1}, _{2}))),
-				    Distinct = Table.Distinct(Combined)
+				    Combined = Table.Combine(List.Transform(Defs, each Expand(_{0}, _{1}, _{2})))
 				in
-				    Distinct
+				    Combined
 
 	annotation PBI_NavigationStepName = Navigation
 

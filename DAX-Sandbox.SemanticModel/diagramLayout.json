@@ -4,14 +4,14 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 0,
+        "x": 1988.2061398261937,
         "y": 0
       },
       "nodes": [
         {
           "location": {
-            "x": 334.19161419941321,
-            "y": 176.19646902232523
+            "x": 431.41254424815179,
+            "y": 764.60387248382938
           },
           "nodeIndex": "f_Respondents",
           "nodeLineageTag": "d42e0339-64d2-4d69-811f-ed933001deac",
@@ -19,12 +19,12 @@
             "height": 300,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 1
         },
         {
           "location": {
-            "x": 852.37053365870031,
-            "y": 312.18728043346817
+            "x": 3976.3705336587004,
+            "y": 518.20884572183866
           },
           "nodeIndex": "_Measures",
           "nodeLineageTag": "b6a77360-5f53-44d1-9fb0-a54ac6b5ae90",
@@ -32,14 +32,54 @@
             "height": 104,
             "width": 234
           },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 3174,
+            "y": 649.714888397202
+          },
+          "nodeIndex": "bf_Rankings",
+          "nodeLineageTag": "6a1d016c-6e24-49b1-8240-47f470ddb896",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 4210.3705336587009,
+            "y": 362.76999233162371
+          },
+          "nodeIndex": "bf_AITool",
+          "nodeLineageTag": "2b5050db-5e1f-41de-990a-62d21357b2c5",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
           "zIndex": 0
         },
         {
           "location": {
-            "x": 135.41467562167554,
-            "y": -50
+            "x": 4494.3705336587009,
+            "y": 362.76999233162371
           },
-          "nodeIndex": "d_Technologies",
+          "nodeIndex": "bf_MultiSelect",
+          "nodeLineageTag": "cc8e516d-b3bf-49b3-b628-508b03acb36d",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4778.3705336587009,
+            "y": 350.76999233162371
+          },
+          "nodeIndex": "bf_Technologies",
+          "nodeLineageTag": "fb9a8745-3594-4658-9402-09c141aedfce",
           "size": {
             "height": 176,
             "width": 234
@@ -48,22 +88,24 @@
         },
         {
           "location": {
-            "x": 544.1391514728457,
-            "y": 526.37456086693635
+            "x": 0,
+            "y": 302.39577880999707
           },
-          "nodeIndex": "d_MultiSelect",
+          "nodeIndex": "d_Age",
+          "nodeLineageTag": "f989278d-5dfa-4898-8094-0d8c897d261d",
           "size": {
-            "height": 152,
+            "height": 128,
             "width": 234
           },
           "zIndex": 0
         },
         {
           "location": {
-            "x": 50,
-            "y": 424.69332310883158
+            "x": 284,
+            "y": 266.39577880999707
           },
-          "nodeIndex": "d_Rankings",
+          "nodeIndex": "d_AIThreat",
+          "nodeLineageTag": "525a661b-290e-44d1-83c5-43e1fa0a4c7b",
           "size": {
             "height": 200,
             "width": 234
@@ -72,19 +114,124 @@
         },
         {
           "location": {
-            "x": 618.37053365870031,
-            "y": 37.741779023067011
+            "x": 568,
+            "y": 266.39577880999707
           },
-          "nodeIndex": "d_AITool",
+          "nodeIndex": "d_Country",
+          "nodeLineageTag": "f0078ae9-90eb-4201-b4ca-d4058bc7173f",
           "size": {
-            "height": 152,
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 852,
+            "y": 302.39577880999707
+          },
+          "nodeIndex": "d_EdLevel",
+          "nodeLineageTag": "b60f60b9-4c87-4373-af8c-d5c26b179ba4",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1136,
+            "y": 266.39577880999707
+          },
+          "nodeIndex": "d_Employment",
+          "nodeLineageTag": "4977afeb-d863-4696-905a-d0f64e7bc2a9",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1420,
+            "y": 266.39577880999707
+          },
+          "nodeIndex": "d_ICorPM",
+          "nodeLineageTag": "cb524e37-7ae2-4352-8a58-cc83a0066087",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1704,
+            "y": 266.39577880999707
+          },
+          "nodeIndex": "d_Industry",
+          "nodeLineageTag": "78c91d99-bb83-44c7-b517-d7c7ec1652b1",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1988,
+            "y": 302.39577880999707
+          },
+          "nodeIndex": "d_JobSat",
+          "nodeLineageTag": "b96a76d2-f488-4e82-aa85-5a900c9113d2",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2272,
+            "y": 266.39577880999707
+          },
+          "nodeIndex": "d_MainBranch",
+          "nodeLineageTag": "04e1c471-9c37-42f4-9d6a-8dd21d9b976d",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2556,
+            "y": 302.39577880999707
+          },
+          "nodeIndex": "d_OrgSize",
+          "nodeLineageTag": "e0f4d069-d104-4043-815d-f00fe439a23c",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2840,
+            "y": 302.39577880999707
+          },
+          "nodeIndex": "d_RemoteWork",
+          "nodeLineageTag": "fe1152a6-bb4e-4472-a332-f903ab1b6a7c",
+          "size": {
+            "height": 128,
             "width": 234
           },
           "zIndex": 0
         }
       ],
       "name": "All tables",
-      "zoomValue": 100,
+      "zoomValue": 50.346892102823205,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,

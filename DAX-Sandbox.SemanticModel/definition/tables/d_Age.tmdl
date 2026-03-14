@@ -1,0 +1,33 @@
+table d_Age
+	lineageTag: f989278d-5dfa-4898-8094-0d8c897d261d
+
+	column Age
+		lineageTag: 9a3c0fc1-4438-4256-ba8e-e09f4569991f
+		isNameInferred
+		sourceColumn: f_Respondents[Age]
+		sortByColumn: Age_Sort
+
+	column Age_Sort
+		lineageTag: 332e0efc-259e-4c07-8d93-c7aec3d6975c
+		isNameInferred
+		sourceColumn: [Age_Sort]
+
+	partition d_Age = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    FILTER(DISTINCT(f_Respondents[Age]), [Age] <> BLANK()),
+				    "Age_Sort",
+				    SWITCH([Age],
+				        "Under 18 years old", 1,
+				        "18-24 years old",    2,
+				        "25-34 years old",    3,
+				        "35-44 years old",    4,
+				        "45-54 years old",    5,
+				        "55-64 years old",    6,
+				        "65 years or older",  7,
+				        "Prefer not to say",  99,
+				        98
+				    )
+				)
+

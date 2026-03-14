@@ -1,0 +1,28 @@
+table d_RemoteWork
+	lineageTag: fe1152a6-bb4e-4472-a332-f903ab1b6a7c
+
+	column RemoteWork
+		lineageTag: 9df67070-43d5-41d0-9b4b-9f72d6b03251
+		isNameInferred
+		sourceColumn: f_Respondents[RemoteWork]
+		sortByColumn: RemoteWork_Sort
+
+	column RemoteWork_Sort
+		lineageTag: 3f1f1e7b-844f-4f32-9db2-1a0e20333abf
+		isNameInferred
+		sourceColumn: [RemoteWork_Sort]
+
+	partition d_RemoteWork = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    FILTER(DISTINCT(f_Respondents[RemoteWork]), [RemoteWork] <> BLANK()),
+				    "RemoteWork_Sort",
+				    SWITCH([RemoteWork],
+				        "In-person",                           1,
+				        "Hybrid (some remote, some in-person)", 2,
+				        "Remote",                              3,
+				        99
+				    )
+				)
+

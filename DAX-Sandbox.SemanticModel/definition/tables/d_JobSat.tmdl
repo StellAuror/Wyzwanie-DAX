@@ -1,0 +1,30 @@
+table d_JobSat
+	lineageTag: b96a76d2-f488-4e82-aa85-5a900c9113d2
+
+	column JobSat
+		lineageTag: ab79c4eb-676d-4566-9cf6-bc6f65dabcd2
+		isNameInferred
+		sourceColumn: f_Respondents[JobSat]
+		sortByColumn: JobSat_Sort
+
+	column JobSat_Sort
+		lineageTag: da7165e0-25cd-421e-a9ab-0a4f5d268813
+		isNameInferred
+		sourceColumn: [JobSat_Sort]
+
+	partition d_JobSat = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    FILTER(DISTINCT(f_Respondents[JobSat]), [JobSat] <> BLANK()),
+				    "JobSat_Sort",
+				    SWITCH([JobSat],
+				        "Very satisfied",                          1,
+				        "Slightly satisfied",                      2,
+				        "Neither satisfied nor dissatisfied",      3,
+				        "Slightly dissatisfied",                   4,
+				        "Very dissatisfied",                       5,
+				        99
+				    )
+				)
+

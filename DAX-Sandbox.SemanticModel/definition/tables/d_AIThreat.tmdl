@@ -1,0 +1,12 @@
+table d_AIThreat
+	lineageTag: 525a661b-290e-44d1-83c5-43e1fa0a4c7b
+
+	column AIThreat
+		lineageTag: d06bd41a-92af-46d0-905d-8907f5d9cd66
+		isNameInferred
+		sourceColumn: f_Respondents[AIThreat]
+
+	partition d_AIThreat = calculated
+		mode: import
+		source = FILTER(DISTINCT(f_Respondents[AIThreat]), [AIThreat] <> BLANK())
+

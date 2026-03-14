@@ -1,0 +1,12 @@
+table d_Country
+	lineageTag: f0078ae9-90eb-4201-b4ca-d4058bc7173f
+
+	column Country
+		lineageTag: c75d72a1-2d7d-4c06-a39f-e7a0aa902d80
+		isNameInferred
+		sourceColumn: f_Respondents[Country]
+
+	partition d_Country = calculated
+		mode: import
+		source = FILTER(DISTINCT(f_Respondents[Country]), [Country] <> BLANK())
+

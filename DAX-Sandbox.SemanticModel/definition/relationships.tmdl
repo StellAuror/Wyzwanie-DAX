@@ -1,1 +1,64 @@
+relationship d_Technologies_ResponseId_f_Respondents_ResponseId
+	crossFilteringBehavior: bothDirections
+	fromColumn: bf_Technologies.ResponseId
+	toColumn: f_Respondents.ResponseId
+
+relationship d_MultiSelect_ResponseId_f_Respondents_ResponseId
+	crossFilteringBehavior: bothDirections
+	fromColumn: bf_MultiSelect.ResponseId
+	toColumn: f_Respondents.ResponseId
+
+relationship d_AITool_ResponseId_f_Respondents_ResponseId
+	crossFilteringBehavior: bothDirections
+	fromColumn: bf_AITool.ResponseId
+	toColumn: f_Respondents.ResponseId
+
+relationship d_Rankings_ResponseId_f_Respondents_ResponseId
+	crossFilteringBehavior: bothDirections
+	fromColumn: bf_Rankings.ResponseId
+	toColumn: f_Respondents.ResponseId
+
+relationship f_Respondents_Country_d_Country_Country
+	fromColumn: f_Respondents.Country
+	toColumn: d_Country.Country
+
+relationship f_Respondents_Age_d_Age_Age
+	fromColumn: f_Respondents.Age
+	toColumn: d_Age.Age
+
+relationship f_Respondents_EdLevel_d_EdLevel_EdLevel
+	fromColumn: f_Respondents.EdLevel
+	toColumn: d_EdLevel.EdLevel
+
+relationship f_Respondents_Employment_d_Employment_Employment
+	fromColumn: f_Respondents.Employment
+	toColumn: d_Employment.Employment
+
+relationship f_Respondents_OrgSize_d_OrgSize_OrgSize
+	fromColumn: f_Respondents.OrgSize
+	toColumn: d_OrgSize.OrgSize
+
+relationship f_Respondents_RemoteWork_d_RemoteWork_RemoteWork
+	fromColumn: f_Respondents.RemoteWork
+	toColumn: d_RemoteWork.RemoteWork
+
+relationship f_Respondents_Industry_d_Industry_Industry
+	fromColumn: f_Respondents.Industry
+	toColumn: d_Industry.Industry
+
+relationship f_Respondents_JobSat_d_JobSat_JobSat
+	fromColumn: f_Respondents.JobSat
+	toColumn: d_JobSat.JobSat
+
+relationship f_Respondents_ICorPM_d_ICorPM_ICorPM
+	fromColumn: f_Respondents.ICorPM
+	toColumn: d_ICorPM.ICorPM
+
+relationship f_Respondents_MainBranch_d_MainBranch_MainBranch
+	fromColumn: f_Respondents.MainBranch
+	toColumn: d_MainBranch.MainBranch
+
+relationship f_Respondents_AIThreat_d_AIThreat_AIThreat
+	fromColumn: f_Respondents.AIThreat
+	toColumn: d_AIThreat.AIThreat
 
