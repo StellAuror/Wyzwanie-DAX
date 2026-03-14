@@ -1,37 +1,41 @@
 {
   "name": "McKinsey Analytics",
   "dataColors": [
-    "#003380",
-    "#0078AE",
-    "#5CB3D3",
-    "#A8D5E8",
-    "#F5A623",
-    "#CC2529",
-    "#7FB539",
-    "#9B59B6",
-    "#566573",
-    "#AABCC6"
+    "#002D6E",
+    "#00A39B",
+    "#F7941D",
+    "#4A90D9",
+    "#6FB43A",
+    "#E8B21C",
+    "#C62828",
+    "#7B4F28",
+    "#B0BEC5",
+    "#455A64"
   ],
   "background": "#FFFFFF",
-  "foreground": "#1A1A1A",
-  "tableAccent": "#0078AE",
-  "good": "#7FB539",
+  "firstLevelElements": "#1A1A1A",
+  "secondLevelElements": "#566573",
+  "thirdLevelElements": "#EEF1F5",
+  "fourthLevelElements": "#B0BEC5",
+  "secondaryBackground": "#C8D6DA",
+  "tableAccent": "#4A90D9",
+  "good": "#6FB43A",
   "neutral": "#566573",
-  "bad": "#CC2529",
-  "maximum": "#003380",
-  "center": "#5CB3D3",
+  "bad": "#C62828",
+  "maximum": "#002D6E",
+  "center": "#4A90D9",
   "minimum": "#D4E9F3",
-  "null": "#AABCC6",
+  "null": "#B0BEC5",
   "textClasses": {
     "callout": {
       "fontSize": 42,
       "fontFace": "Segoe UI Light",
-      "color": "#003380"
+      "color": "#002D6E"
     },
     "title": {
       "fontSize": 16,
       "fontFace": "Segoe UI Semibold",
-      "color": "#003380"
+      "color": "#002D6E"
     },
     "header": {
       "fontSize": 12,
@@ -52,9 +56,9 @@
             "show": true,
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 14,
-            "fontColor": { "solid": { "color": "#003380" } },
+            "fontColor": { "solid": { "color": "#002D6E" } },
             "background": { "solid": { "color": "#FFFFFF" } },
-            "alignment": "left"
+            "alignment": "Left"
           }
         ],
         "background": [
@@ -88,7 +92,7 @@
           {
             "fontSize": 36,
             "fontFamily": "Segoe UI Light",
-            "fontColor": { "solid": { "color": "#003380" } }
+            "fontColor": { "solid": { "color": "#002D6E" } }
           }
         ],
         "categoryLabels": [
@@ -121,7 +125,7 @@
           {
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 14,
-            "fontColor": { "solid": { "color": "#003380" } }
+            "fontColor": { "solid": { "color": "#002D6E" } }
           }
         ],
         "categoryLabels": [
@@ -135,18 +139,13 @@
           {
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 11,
-            "fontColor": { "solid": { "color": "#003380" } }
+            "fontColor": { "solid": { "color": "#002D6E" } }
           }
         ]
       }
     },
     "clusteredBarChart": {
       "*": {
-        "dataPoint": [
-          {
-            "defaultColor": { "solid": { "color": "#003380" } }
-          }
-        ],
         "categoryAxis": [
           {
             "fontFamily": "Segoe UI",
@@ -175,11 +174,6 @@
     },
     "clusteredColumnChart": {
       "*": {
-        "dataPoint": [
-          {
-            "defaultColor": { "solid": { "color": "#003380" } }
-          }
-        ],
         "categoryAxis": [
           {
             "fontFamily": "Segoe UI",
@@ -331,8 +325,8 @@
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 11,
             "fontColor": { "solid": { "color": "#FFFFFF" } },
-            "background": { "solid": { "color": "#003380" } },
-            "alignment": "left",
+            "background": { "solid": { "color": "#002D6E" } },
+            "alignment": "Left",
             "outline": "None"
           }
         ],
@@ -351,7 +345,7 @@
           {
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 10,
-            "fontColor": { "solid": { "color": "#003380" } },
+            "fontColor": { "solid": { "color": "#002D6E" } },
             "background": { "solid": { "color": "#E5EBF3" } }
           }
         ]
@@ -364,8 +358,8 @@
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 11,
             "fontColor": { "solid": { "color": "#FFFFFF" } },
-            "background": { "solid": { "color": "#003380" } },
-            "alignment": "left",
+            "background": { "solid": { "color": "#002D6E" } },
+            "alignment": "Left",
             "outline": "None"
           }
         ],
@@ -373,7 +367,7 @@
           {
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 11,
-            "fontColor": { "solid": { "color": "#003380" } },
+            "fontColor": { "solid": { "color": "#002D6E" } },
             "background": { "solid": { "color": "#EBF1FA" } },
             "outline": "None"
           }
@@ -391,7 +385,7 @@
           {
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 10,
-            "fontColor": { "solid": { "color": "#003380" } },
+            "fontColor": { "solid": { "color": "#002D6E" } },
             "background": { "solid": { "color": "#D0DDF0" } }
           }
         ],
@@ -418,7 +412,7 @@
           {
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 11,
-            "fontColor": { "solid": { "color": "#003380" } }
+            "fontColor": { "solid": { "color": "#002D6E" } }
           }
         ],
         "header": [
@@ -426,7 +420,7 @@
             "show": true,
             "fontFamily": "Segoe UI Semibold",
             "fontSize": 11,
-            "fontColor": { "solid": { "color": "#003380" } },
+            "fontColor": { "solid": { "color": "#002D6E" } },
             "background": { "solid": { "color": "#FFFFFF" } }
           }
         ],
@@ -445,13 +439,13 @@
           {
             "fontFamily": "Segoe UI Light",
             "fontSize": 36,
-            "fontColor": { "solid": { "color": "#003380" } }
+            "fontColor": { "solid": { "color": "#002D6E" } }
           }
         ],
         "trendline": [
           {
             "show": true,
-            "color": { "solid": { "color": "#0078AE" } }
+            "color": { "solid": { "color": "#4A90D9" } }
           }
         ],
         "goals": [
@@ -532,9 +526,9 @@
           {
             "sentimentColors": [
               {
-                "good": { "solid": { "color": "#7FB539" } },
-                "bad": { "solid": { "color": "#CC2529" } },
-                "total": { "solid": { "color": "#003380" } }
+                "good": { "solid": { "color": "#6FB43A" } },
+                "bad": { "solid": { "color": "#C62828" } },
+                "total": { "solid": { "color": "#002D6E" } }
               }
             ]
           }
@@ -554,7 +548,7 @@
       "*": {
         "line": [
           {
-            "lineColor": { "solid": { "color": "#003380" } },
+            "lineColor": { "solid": { "color": "#002D6E" } },
             "strokeWidth": 2
           }
         ]
@@ -572,7 +566,7 @@
         "fill": [
           {
             "show": true,
-            "foregroundColor": { "solid": { "color": "#003380" } }
+            "foregroundColor": { "solid": { "color": "#002D6E" } }
           }
         ],
         "border": [

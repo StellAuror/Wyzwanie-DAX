@@ -8,7 +8,16 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 1
 
-annotation PBI_ProTooling = ["DevMode"]
+annotation PBI_ProTooling = ["DevMode","TMDL-Extension"]
+
+annotation PBI_QueryOrder = ["OriginalData","f_Respondents","d_Technologies","d_MultiSelect","d_Rankings","d_AITool","_Measures"]
+
+ref table f_Respondents
+ref table d_Technologies
+ref table d_MultiSelect
+ref table d_Rankings
+ref table d_AITool
+ref table _Measures
 
 ref cultureInfo en-US
 

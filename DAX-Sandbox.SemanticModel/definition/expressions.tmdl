@@ -1,0 +1,23 @@
+expression OriginalData =
+		let
+		    BaseUrl = "https://raw.githubusercontent.com/StellAuror/Wyzwanie-DAX/main/data/",
+		
+		    LoadPart = (n as number) =>
+		        Table.PromoteHeaders(
+		            Csv.Document(
+		                Web.Contents(BaseUrl & "survey_results_public_part" & Number.ToText(n) & ".csv"),
+		                [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+		            ),
+		            [PromoteAllScalars = true]
+		        ),
+		
+		    Tables = List.Transform({1..5}, each LoadPart(_)),
+		    Combined = Table.Combine(Tables)
+		in
+		    Combined
+	lineageTag: 3c1d780d-76bf-454e-ab89-7ef5b7d0db50
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

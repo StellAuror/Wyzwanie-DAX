@@ -1,0 +1,109 @@
+table d_Rankings
+	lineageTag: 6a1d016c-6e24-49b1-8240-47f470ddb896
+
+	column QuestionGroup
+		dataType: string
+		lineageTag: f812f327-9088-404f-ba95-0bfabe7780ff
+		summarizeBy: none
+		sourceColumn: QuestionGroup
+
+		annotation SummarizationSetBy = Automatic
+
+	column ColumnName
+		dataType: string
+		lineageTag: a49672c4-1024-48ae-a8ed-3469b3b16e8b
+		summarizeBy: none
+		sourceColumn: ColumnName
+
+		annotation SummarizationSetBy = Automatic
+
+	column ItemLabel
+		dataType: string
+		lineageTag: 94985ff0-da02-47d4-89ce-89ebd7d4ded8
+		summarizeBy: none
+		sourceColumn: ItemLabel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 0367b570-dd8d-49aa-804b-a251fbc17dc6
+		summarizeBy: sum
+		sourceColumn: Rank
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Query1 (4)' = m
+		mode: import
+		source =
+				let
+				    Source = OriginalData,
+				
+				    // Mapowanie kolumna → opis (z survey_results_schema.csv)
+				    LabelMap = [
+				        TechEndorse_1  = "AI integration",           TechEndorse_2  = "Easy-to-use API",
+				        TechEndorse_3  = "Robust API",               TechEndorse_4  = "Customizable codebase",
+				        TechEndorse_5  = "Reputation for quality",   TechEndorse_6  = "Open-source connection",
+				        TechEndorse_7  = "Good brand",               TechEndorse_8  = "Reliability / low latency",
+				        TechEndorse_9  = "Manageable costs",         TechEndorse_13 = "Other",
+				        TechOppose_1   = "Lack of AI",               TechOppose_2   = "Poor usability",
+				        TechOppose_3   = "Lack of API",              TechOppose_5   = "Inefficient",
+				        TechOppose_7   = "Prohibitive pricing",      TechOppose_9   = "Security concerns",
+				        TechOppose_11  = "Better alternatives",      TechOppose_13  = "Outdated technology",
+				        TechOppose_16  = "Ethical concerns",         TechOppose_15  = "Other",
+				        JobSatPoints_1  = "Control over quality",    JobSatPoints_2  = "Autonomy",
+				        JobSatPoints_16 = "Likes manager",           JobSatPoints_3  = "Team collaboration",
+				        JobSatPoints_4  = "Expert mentors",          JobSatPoints_5  = "Mentoring others",
+				        JobSatPoints_6  = "Specialized expertise",   JobSatPoints_7  = "Real-world problems",
+				        JobSatPoints_8  = "Job stability",           JobSatPoints_9  = "Complex challenges",
+				        JobSatPoints_10 = "New technologies",        JobSatPoints_11 = "Competitive pay",
+				        JobSatPoints_13 = "Peer recognition",        JobSatPoints_14 = "Leadership recognition",
+				        JobSatPoints_15 = "Other",
+				        SO_Actions_1   = "Browse recent Q&A",        SO_Actions_16  = "Read/vote comments",
+				        SO_Actions_3   = "Bookmark posts",           SO_Actions_4   = "Open via search",
+				        SO_Actions_5   = "Ask question",             SO_Actions_6   = "Answer question",
+				        SO_Actions_9   = "Comment on posts",         SO_Actions_7   = "Upvote/Downvote",
+				        SO_Actions_10  = "Use chat feature",         SO_Actions_15  = "Other"
+				    ],
+				
+				    Groups = {
+				        {"TechEndorse",   {"TechEndorse_1","TechEndorse_2","TechEndorse_3","TechEndorse_4",
+				                           "TechEndorse_5","TechEndorse_6","TechEndorse_7","TechEndorse_8",
+				                           "TechEndorse_9","TechEndorse_13"}},
+				        {"TechOppose",    {"TechOppose_1","TechOppose_2","TechOppose_3","TechOppose_5",
+				                           "TechOppose_7","TechOppose_9","TechOppose_11","TechOppose_13",
+				                           "TechOppose_16","TechOppose_15"}},
+				        {"JobSatPoints",  {"JobSatPoints_1","JobSatPoints_2","JobSatPoints_16","JobSatPoints_3",
+				                           "JobSatPoints_4","JobSatPoints_5","JobSatPoints_6","JobSatPoints_7",
+				                           "JobSatPoints_8","JobSatPoints_9","JobSatPoints_10","JobSatPoints_11",
+				                           "JobSatPoints_13","JobSatPoints_14","JobSatPoints_15"}},
+				        {"SO_Actions",    {"SO_Actions_1","SO_Actions_16","SO_Actions_3","SO_Actions_4",
+				                           "SO_Actions_5","SO_Actions_6","SO_Actions_9","SO_Actions_7",
+				                           "SO_Actions_10","SO_Actions_15"}}
+				    },
+				
+				    ExpandGroup = (groupName as text, cols as list) =>
+				    let
+				        T        = Table.SelectColumns(Source, List.Combine({{"ResponseId"}, cols})),
+				        Unpivot  = Table.UnpivotOtherColumns(T, {"ResponseId"}, "ColumnName", "Rank"),
+				        Notnull  = Table.SelectRows(Unpivot, each [Rank] <> null and [Rank] <> ""),
+				        WithGrp  = Table.AddColumn(Notnull, "QuestionGroup", each groupName, type text),
+				        WithLbl  = Table.AddColumn(WithGrp, "ItemLabel", 
+				                       each if Record.HasFields(LabelMap, [ColumnName]) 
+				                            then Record.Field(LabelMap, [ColumnName]) 
+				                            else [ColumnName], type text),
+				        Typed    = Table.TransformColumnTypes(WithLbl, {{"Rank", Int64.Type}})
+				    in
+				        Table.SelectColumns(Typed, {"QuestionGroup", "ColumnName", "ItemLabel", "Rank"}),
+				
+				    Combined = Table.Combine(List.Transform(Groups, each ExpandGroup(_{0}, _{1}))),
+				    #"Replaced Errors" = Table.ReplaceErrorValues(Combined, {{"Rank", null}}),
+				    Distinct = Table.Distinct(#"Replaced Errors")
+				in
+				    Distinct
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

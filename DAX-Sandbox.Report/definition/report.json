@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "McKinsey Analytics",
+      "name": "McKinsey_Analytics5984732818518527.json",
       "reportVersionAtImport": {
         "visual": "2.6.0",
         "report": "3.1.0",
@@ -52,8 +52,13 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "McKinsey Analytics",
-          "path": "RegisteredResources/McKinsey-Theme.json",
+          "name": "Background4992325136907866.png",
+          "path": "Background4992325136907866.png",
+          "type": "Image"
+        },
+        {
+          "name": "McKinsey_Analytics5984732818518527.json",
+          "path": "McKinsey_Analytics5984732818518527.json",
           "type": "CustomTheme"
         }
       ]

@@ -1,0 +1,409 @@
+table f_Respondents
+	lineageTag: d42e0339-64d2-4d69-811f-ed933001deac
+
+	column ResponseId
+		dataType: string
+		lineageTag: 9723d687-5c75-45ca-ac96-1699e5d6cbba
+		summarizeBy: none
+		sourceColumn: ResponseId
+
+		annotation SummarizationSetBy = Automatic
+
+	column MainBranch
+		dataType: string
+		lineageTag: d5cd787a-ca6e-4675-8ad0-494393c391e9
+		summarizeBy: none
+		sourceColumn: MainBranch
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age
+		dataType: string
+		lineageTag: 46cdc857-f9a4-4fd0-b5d0-28bb58abcc85
+		summarizeBy: none
+		sourceColumn: Age
+
+		annotation SummarizationSetBy = Automatic
+
+	column EdLevel
+		dataType: string
+		lineageTag: 5c1e86be-3e9e-472c-870d-091ca334fd1a
+		summarizeBy: none
+		sourceColumn: EdLevel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Employment
+		dataType: string
+		lineageTag: 2d140920-bdf5-4cfd-947b-af1ba0f9ff24
+		summarizeBy: none
+		sourceColumn: Employment
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmploymentAddl
+		dataType: string
+		lineageTag: b09f4e22-3582-4e2b-a4b7-210d0fd60e1b
+		summarizeBy: none
+		sourceColumn: EmploymentAddl
+
+		annotation SummarizationSetBy = Automatic
+
+	column WorkExp
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ebab01a-0c0f-498b-bdc4-46ce748d7077
+		summarizeBy: sum
+		sourceColumn: WorkExp
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearsCode
+		dataType: int64
+		formatString: 0
+		lineageTag: d45fd83a-5e3f-4818-a357-a3f1fd0e3056
+		summarizeBy: count
+		sourceColumn: YearsCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column ICorPM
+		dataType: string
+		lineageTag: a7847a70-cff2-4370-8cbc-97a9bc174cbd
+		summarizeBy: none
+		sourceColumn: ICorPM
+
+		annotation SummarizationSetBy = Automatic
+
+	column RemoteWork
+		dataType: string
+		lineageTag: 75fc74b5-25a0-4cf8-a264-ba7af7c6a364
+		summarizeBy: none
+		sourceColumn: RemoteWork
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrgSize
+		dataType: string
+		lineageTag: 0d22b24b-e84a-4c19-8b32-b673d53d0066
+		summarizeBy: none
+		sourceColumn: OrgSize
+
+		annotation SummarizationSetBy = Automatic
+
+	column Industry
+		dataType: string
+		lineageTag: b2626189-5d3f-45f7-8456-f986276d1828
+		summarizeBy: none
+		sourceColumn: Industry
+
+		annotation SummarizationSetBy = Automatic
+
+	column JobSat
+		dataType: string
+		lineageTag: f63c31e4-7df1-40b5-a29a-529b08865749
+		summarizeBy: none
+		sourceColumn: JobSat
+
+		annotation SummarizationSetBy = Automatic
+
+	column PurchaseInfluence
+		dataType: string
+		lineageTag: f3492978-90f3-462b-8a7f-5687c0f725a6
+		summarizeBy: none
+		sourceColumn: PurchaseInfluence
+
+		annotation SummarizationSetBy = Automatic
+
+	column TechEndorseIntro
+		dataType: string
+		lineageTag: 08db8208-82e1-42b0-a62e-df245fca3fce
+		summarizeBy: none
+		sourceColumn: TechEndorseIntro
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: 030bd51c-9a5e-4a60-adf1-0e6999145125
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Currency
+		dataType: string
+		lineageTag: 0f01c00f-cbd1-4f7a-bed0-e6a4a1106c9d
+		summarizeBy: none
+		sourceColumn: Currency
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompTotal
+		dataType: int64
+		formatString: 0
+		lineageTag: 77cf2b48-11f6-497d-ac89-d8245e79c952
+		summarizeBy: sum
+		sourceColumn: CompTotal
+
+		annotation SummarizationSetBy = Automatic
+
+	column ConvertedCompYearly
+		dataType: int64
+		formatString: 0
+		lineageTag: 67204ee3-e675-43ce-bf2d-a170617b864d
+		summarizeBy: sum
+		sourceColumn: ConvertedCompYearly
+
+		annotation SummarizationSetBy = Automatic
+
+	column AISelect
+		dataType: string
+		lineageTag: ea988a44-ace9-431a-bcf2-91cba33411a6
+		summarizeBy: none
+		sourceColumn: AISelect
+
+		annotation SummarizationSetBy = Automatic
+
+	column AISent
+		dataType: string
+		lineageTag: 3784ac96-f355-484f-873c-dda6d1749f58
+		summarizeBy: none
+		sourceColumn: AISent
+
+		annotation SummarizationSetBy = Automatic
+
+	column AIAcc
+		dataType: string
+		lineageTag: f1874ebb-0ec8-4651-aee8-6b044e9b9462
+		summarizeBy: none
+		sourceColumn: AIAcc
+
+		annotation SummarizationSetBy = Automatic
+
+	column AIComplex
+		dataType: string
+		lineageTag: fb5c9b17-1215-4c4a-9abf-a84ffaa9309c
+		summarizeBy: none
+		sourceColumn: AIComplex
+
+		annotation SummarizationSetBy = Automatic
+
+	column AIThreat
+		dataType: string
+		lineageTag: 4e9dc748-e7f3-4a48-8591-5c521daba541
+		summarizeBy: none
+		sourceColumn: AIThreat
+
+		annotation SummarizationSetBy = Automatic
+
+	column NewRole
+		dataType: string
+		lineageTag: 1690e9ad-cc83-4c10-b294-dcee721b9de8
+		summarizeBy: none
+		sourceColumn: NewRole
+
+		annotation SummarizationSetBy = Automatic
+
+	column ToolCountWork
+		dataType: int64
+		formatString: 0
+		lineageTag: 001e0a9b-0403-4ba7-9c61-71ed622c85f7
+		summarizeBy: sum
+		sourceColumn: ToolCountWork
+
+		annotation SummarizationSetBy = Automatic
+
+	column ToolCountPersonal
+		dataType: int64
+		formatString: 0
+		lineageTag: 2e13f0eb-55e9-41a1-9b82-48302221313f
+		summarizeBy: sum
+		sourceColumn: ToolCountPersonal
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOAccount
+		dataType: string
+		lineageTag: 1a6f9cc1-f407-4012-9f76-61284f286f0b
+		summarizeBy: none
+		sourceColumn: SOAccount
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOVisitFreq
+		dataType: string
+		lineageTag: b7c38e68-e4f0-4969-870b-44dd477f6585
+		summarizeBy: none
+		sourceColumn: SOVisitFreq
+
+		annotation SummarizationSetBy = Automatic
+
+	column SODuration
+		dataType: string
+		lineageTag: bdeb9bea-a227-4c4a-bb8d-0d31104510a0
+		summarizeBy: none
+		sourceColumn: SODuration
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOPartFreq
+		dataType: string
+		lineageTag: 3f91e12b-4b66-4587-8c6e-97d1139a59cb
+		summarizeBy: none
+		sourceColumn: SOPartFreq
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOComm
+		dataType: string
+		lineageTag: 89163b72-30a8-4eab-a097-66e50a72f3ac
+		summarizeBy: none
+		sourceColumn: SOComm
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOFriction
+		dataType: string
+		lineageTag: 22e5a1b1-40df-4389-96ea-6309037ff2b9
+		summarizeBy: none
+		sourceColumn: SOFriction
+
+		annotation SummarizationSetBy = Automatic
+
+	column AIAgents
+		dataType: string
+		lineageTag: 7dff25a2-9aed-4b26-bece-dca987f0cabe
+		summarizeBy: none
+		sourceColumn: AIAgents
+
+		annotation SummarizationSetBy = Automatic
+
+	column AIAgentChange
+		dataType: string
+		lineageTag: 713cc05f-0a98-4e0d-9b68-f5fd01f81f28
+		summarizeBy: none
+		sourceColumn: AIAgentChange
+
+		annotation SummarizationSetBy = Automatic
+
+	column LearnCodeChoose
+		dataType: string
+		lineageTag: e41d9f6f-4c78-4a4e-a057-1e0d3472651f
+		summarizeBy: none
+		sourceColumn: LearnCodeChoose
+
+		annotation SummarizationSetBy = Automatic
+
+	column LearnCodeAI
+		dataType: string
+		lineageTag: 606dd475-fa4b-48b9-bb7a-2fbd1227d153
+		summarizeBy: none
+		sourceColumn: LearnCodeAI
+
+		annotation SummarizationSetBy = Automatic
+
+	column LanguageChoice
+		dataType: string
+		lineageTag: 69374678-9c2e-4395-97ca-a4e68abe0f1e
+		summarizeBy: none
+		sourceColumn: LanguageChoice
+
+		annotation SummarizationSetBy = Automatic
+
+	column DatabaseChoice
+		dataType: string
+		lineageTag: 047563a0-c2e0-4b22-afa6-6b2ab83326a0
+		summarizeBy: none
+		sourceColumn: DatabaseChoice
+
+		annotation SummarizationSetBy = Automatic
+
+	column PlatformChoice
+		dataType: string
+		lineageTag: 616eac82-71b6-4d9e-a9fe-270f5966b608
+		summarizeBy: none
+		sourceColumn: PlatformChoice
+
+		annotation SummarizationSetBy = Automatic
+
+	column WebframeChoice
+		dataType: string
+		lineageTag: a0e9fb5b-431e-4772-a4cf-2cd4c668e3e6
+		summarizeBy: none
+		sourceColumn: WebframeChoice
+
+		annotation SummarizationSetBy = Automatic
+
+	column DevEnvsChoice
+		dataType: string
+		lineageTag: a94b0f4e-7e08-4085-b2aa-7d104c987370
+		summarizeBy: none
+		sourceColumn: DevEnvsChoice
+
+		annotation SummarizationSetBy = Automatic
+
+	column AIModelsChoice
+		dataType: string
+		lineageTag: 13904ec4-a6f9-460d-a850-bfa5a0d0dd19
+		summarizeBy: none
+		sourceColumn: AIModelsChoice
+
+		annotation SummarizationSetBy = Automatic
+
+	column AIExplain
+		dataType: string
+		lineageTag: b3fa847e-7328-4eb8-b5ab-e6070d9d95a2
+		summarizeBy: none
+		sourceColumn: AIExplain
+
+		annotation SummarizationSetBy = Automatic
+
+	column AIOpen
+		dataType: string
+		lineageTag: f8bce3b4-a20a-46b7-b3df-97a628476cc8
+		summarizeBy: none
+		sourceColumn: AIOpen
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Query1 = m
+		mode: import
+		source =
+				let
+				    Source = OriginalData,
+				    ScalarCols = {
+				        "ResponseId", "MainBranch", "Age", "EdLevel", "Employment", "EmploymentAddl",
+				        "WorkExp", "YearsCode", "ICorPM", "RemoteWork", "OrgSize", "Industry", "JobSat",
+				        "PurchaseInfluence", "TechEndorseIntro", "Country", "Currency",
+				        "CompTotal", "ConvertedCompYearly",
+				        "AISelect", "AISent", "AIAcc", "AIComplex", "AIThreat",
+				        "NewRole", "ToolCountWork", "ToolCountPersonal",
+				        "SOAccount", "SOVisitFreq", "SODuration", "SOPartFreq", "SOComm", "SOFriction",
+				        "AIAgents", "AIAgentChange",
+				        "LearnCodeChoose", "LearnCodeAI",
+				        "LanguageChoice", "DatabaseChoice", "PlatformChoice",
+				        "WebframeChoice", "DevEnvsChoice", "AIModelsChoice",
+				        "AIExplain", "AIOpen"
+				    },
+				    Selected = Table.SelectColumns(Source, List.Intersect({ScalarCols, Table.ColumnNames(Source)})),
+				    #"Replaced Value" = Table.ReplaceValue(Selected,"NA",null,Replacer.ReplaceValue,{"ToolCountWork", "ToolCountPersonal"}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Replaced Value","NA",null,Replacer.ReplaceValue,{"CompTotal", "ConvertedCompYearly"}),
+				    #"Replaced Value2" = Table.ReplaceValue(#"Replaced Value1","NA",null,Replacer.ReplaceValue,{"WorkExp", "YearsCode"}),
+				    Typed = Table.TransformColumnTypes(#"Replaced Value2", {
+				        {"WorkExp",            Int64.Type},
+				        {"YearsCode",          Int64.Type},
+				        {"CompTotal",          Int64.Type},
+				        {"ConvertedCompYearly",Int64.Type},
+				        {"ToolCountWork",      Int64.Type},
+				        {"ToolCountPersonal",  Int64.Type}
+				    }),
+				    #"Removed Errors" = Table.RemoveRowsWithErrors(Typed, {"WorkExp"}),
+				    #"Removed Errors1" = Table.RemoveRowsWithErrors(#"Removed Errors", {"CompTotal"})
+				in
+				    #"Removed Errors1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
