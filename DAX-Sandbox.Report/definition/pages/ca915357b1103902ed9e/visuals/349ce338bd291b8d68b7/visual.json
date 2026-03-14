@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "349ce338bd291b8d68b7",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 956,
+    "width": 837,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "query": {
+      "queryState": {
+        "content": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_HTML"
+                    }
+                  },
+                  "Property": "09. Wyzwanie - Modelowanie i relacje"
+                }
+              },
+              "queryRef": "_HTML.09. Wyzwanie - Modelowanie i relacje",
+              "nativeQueryRef": "09. Wyzwanie - Modelowanie i relacje"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "63dcf745c1d6d92c7aa1",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b403a094944802a9e0b7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_HTML"
+              }
+            },
+            "Property": "09. Wyzwanie - Modelowanie i relacje"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

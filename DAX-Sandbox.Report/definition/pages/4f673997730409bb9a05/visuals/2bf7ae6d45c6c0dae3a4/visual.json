@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "2bf7ae6d45c6c0dae3a4",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 956,
+    "width": 837,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "query": {
+      "queryState": {
+        "content": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_HTML"
+                    }
+                  },
+                  "Property": "07. Wyzwanie - Funkcje tabel"
+                }
+              },
+              "queryRef": "_HTML.07. Wyzwanie - Funkcje tabel",
+              "nativeQueryRef": "07. Wyzwanie - Funkcje tabel"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "e5bf578f34071515cac0",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "86c817454d38b359ba99",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_HTML"
+              }
+            },
+            "Property": "07. Wyzwanie - Funkcje tabel"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

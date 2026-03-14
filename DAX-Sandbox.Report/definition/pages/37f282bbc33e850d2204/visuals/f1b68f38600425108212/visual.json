@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "f1b68f38600425108212",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 956,
+    "width": 837,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "query": {
+      "queryState": {
+        "content": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_HTML"
+                    }
+                  },
+                  "Property": "02. Wyzwanie - Logika warunkowa i klasyfikacja"
+                }
+              },
+              "queryRef": "_HTML.02. Wyzwanie - Logika warunkowa i klasyfikacja",
+              "nativeQueryRef": "02. Wyzwanie - Logika warunkowa i klasyfikacja"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "cc39336fdb798a072ced",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "75af481b4cc23ed6328d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_HTML"
+              }
+            },
+            "Property": "02. Wyzwanie - Logika warunkowa i klasyfikacja"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

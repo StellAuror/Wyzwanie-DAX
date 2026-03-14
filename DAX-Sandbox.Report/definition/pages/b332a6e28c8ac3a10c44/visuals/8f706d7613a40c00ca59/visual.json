@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "8f706d7613a40c00ca59",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 956,
+    "width": 837,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "query": {
+      "queryState": {
+        "content": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_HTML"
+                    }
+                  },
+                  "Property": "04. Wyzwanie - Funkcje iteracyjne"
+                }
+              },
+              "queryRef": "_HTML.04. Wyzwanie - Funkcje iteracyjne",
+              "nativeQueryRef": "04. Wyzwanie - Funkcje iteracyjne"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "bc6b7f019515e8645043",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c0800be73e0b57e7b869",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_HTML"
+              }
+            },
+            "Property": "04. Wyzwanie - Funkcje iteracyjne"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "42c1aa5d61132bab0a75",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 956,
+    "width": 837,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "query": {
+      "queryState": {
+        "content": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_HTML"
+                    }
+                  },
+                  "Property": "Wstęp do Wyzwania - DAX Challenge"
+                }
+              },
+              "queryRef": "_HTML.Wstęp do Wyzwania - DAX Challenge",
+              "nativeQueryRef": "Wstęp do Wyzwania - DAX Challenge"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "455e18019bb8c479d5c7",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e6f76a3687639c0a4dbc",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_HTML"
+              }
+            },
+            "Property": "Wstęp do Wyzwania - DAX Challenge"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "746eaf97089d039bca67",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 956,
+    "width": 837,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "query": {
+      "queryState": {
+        "content": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_HTML"
+                    }
+                  },
+                  "Property": "05. Wyzwanie - Zmienne i dekompozycja miar"
+                }
+              },
+              "queryRef": "_HTML.05. Wyzwanie - Zmienne i dekompozycja miar",
+              "nativeQueryRef": "05. Wyzwanie - Zmienne i dekompozycja miar"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "1e6a10e38d362a1be382",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "4b4b7dc7cc25d1a8cb97",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_HTML"
+              }
+            },
+            "Property": "05. Wyzwanie - Zmienne i dekompozycja miar"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

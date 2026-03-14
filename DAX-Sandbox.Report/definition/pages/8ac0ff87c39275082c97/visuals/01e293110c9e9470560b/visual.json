@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "01e293110c9e9470560b",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 956,
+    "width": 837,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "query": {
+      "queryState": {
+        "content": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_HTML"
+                    }
+                  },
+                  "Property": "03 Wyzwanie - Kontekst filtru i CALCULATE"
+                }
+              },
+              "queryRef": "_HTML.03 Wyzwanie - Kontekst filtru i CALCULATE",
+              "nativeQueryRef": "03 Wyzwanie - Kontekst filtru i CALCULATE"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "0d603312598abd70e2d4",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a98512c43b69c0272c29",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_HTML"
+              }
+            },
+            "Property": "03 Wyzwanie - Kontekst filtru i CALCULATE"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
