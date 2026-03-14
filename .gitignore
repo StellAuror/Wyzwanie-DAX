@@ -1,2 +1,5 @@
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
+
+# Large data files - too big for GitHub (>100MB)
+data/survey_results_public.csv
